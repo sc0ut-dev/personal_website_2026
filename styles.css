@@ -1,0 +1,229 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #2C2C2C;
+}
+
+header {
+    background-color: #2C2C2C;
+    color: #F0EBE1;
+    padding: 20px 0;
+    text-align: center;
+    border-bottom: #706860 1px solid;
+    position: relative;
+}
+
+main {
+    max-width: 100%;
+    margin: auto;
+    padding: 20px;
+    background-color: #2C2C2C;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    color: #F0EBE1;
+}
+
+.monogram {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 200;
+    color: #C9A96E;
+    letter-spacing: 2px;
+    position: absolute;
+    left: 2%;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+nav ul {
+    text-decoration: none;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+nav ul li {
+    display: inline;
+}
+
+
+
+nav ul li a {
+    font-family: 'Inter', serif;
+    letter-spacing: 2px;
+    text-decoration: none;
+    color: #A09484;
+    justify-content: center;
+    gap: 20px;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 25%;
+}
+
+.hero-image {
+    max-width: 30%;
+    min-width: 30%;
+    margin: 5rem auto;
+    display: flex;
+    justify-content: center;
+    border-radius: 360px;
+    border: #C9A96E 2px solid;
+    box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.5);
+    margin-bottom: 4rem;
+    overflow: hidden;
+
+}
+
+.hero-image:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+
+.hero-text {
+    max-width: 60%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-subtitle {
+    font-size: 15px;
+    font-family: Inter, sans-serif;
+    font-weight: 300;
+    color: #C9A96E;
+    letter-spacing: 1px;
+    margin-bottom: 20px; 
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 0 20%;
+}
+
+.container:after {
+    content: "";
+    width: 30%;
+    display: block;
+    border-bottom: #706860 1px solid;
+    margin: 5% auto;
+    padding: 0 20%;
+}
+
+h1 {
+font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    font-weight: 400;
+    color: #F0EBE1;
+    line-height: 1.2;   
+    margin: auto;
+    display: block;
+    text-align: center;
+    line-height: 1.2p;
+}
+
+h2 {
+    font-family: 'Inter', serif;
+    font-size: 18px;
+    font-weight: 300;
+    letter-spacing: 2px;
+    color: #C9A96E;
+    margin: auto;
+    display: flex;
+    align-items: center;
+}
+
+h4 {
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    color: #C9A96E;
+    display: flex;
+    align-items: center;
+    letter-spacing: 3px;
+}
+
+p {
+font-family: 'Inter', sans-serif;
+font-size: 15px;
+color: #C4B8A8;
+line-height: 1.8;
+}
+
+.list {
+    color: #C4B8A8;
+    background-color: #3f3b36;
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border:#706860 1px solid;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+footer {
+    background-color: #2C2C2C;
+    color: #F0EBE1;
+    text-align: center;
+    padding: 10px 0;
+    border-top: #706860 1px solid;
+}
+
+/* For Mobile Responsiveness*/
+@media (max-width: 768px) {
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        padding: 0 10px;
+    }
+
+    .monogram {
+        position: static;
+        transform: none;
+        width: 100%;
+        text-align: center;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        padding: 0 5%;
+        text-align: center;
+    }
+
+    .hero-image {
+        max-width: 60%;
+        min-width: 60%;
+        margin: 2rem auto 1.5rem;
+    }
+
+    .hero-text {
+        max-width: 100%;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h4 {
+        font-size: 13px;
+        letter-spacing: 2px;
+        justify-content: center;
+    }
+
+    .container {
+        padding: 0 5%;
+    }
+}
